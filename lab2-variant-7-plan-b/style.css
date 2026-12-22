@@ -1,0 +1,39 @@
+body {
+  background: #edf3f1;
+  color: #173b42;
+  font: 16px Arial, sans-serif;
+  margin: 0;
+}
+main {
+  display: flow-root;
+  max-width: 800px;
+  margin: 4vw auto;
+  background: white;
+  padding: 4%;
+}
+.code {
+  float: right;
+  position: relative;
+  top: 5px;
+  padding: 7px;
+  background: #d5f1df;
+  font-size: 13px;
+}
+#title { color: #173b42; padding-right: 85px; }
+img { display: block; width: 800px; max-width: 100%; margin: auto; }
+@media (max-width: 1200px) { img { width: 600px; } }
+@media (max-width: 800px) { img { width: 400px; } }
+table {
+  margin: 24px auto;
+  border-collapse: collapse;
+  border: 2px solid brown;
+  width: min(100%, 460px);
+  text-align: center;
+  font: 18px Georgia, serif;
+}
+caption { margin-bottom: 12px; font: bold 18px Arial; }
+thead { background: brown; color: white; font-size: 23px; }
+th, td { padding: 9px; border-bottom: 1px solid tomato; }
+tbody th:first-child { text-align: left; font-weight: normal; }
+tbody tr:nth-child(odd) { background: ivory; }
+tbody tr:nth-child(even) { background: cornsilk; }
