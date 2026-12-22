@@ -1,0 +1,67 @@
+body {
+  background: #edf3f1;
+  color: #173b42;
+  font: 16px Arial, sans-serif;
+  margin: 0;
+}
+main {
+  display: flow-root;
+  max-width: 800px;
+  margin: 4vw auto;
+  background: white;
+  padding: 4%;
+}
+.code {
+  float: right;
+  position: relative;
+  top: 5px;
+  padding: 7px;
+  background: #d5f1df;
+  font-size: 13px;
+}
+#title { color: #173b42; padding-right: 85px; }
+nav { float: left; width: 30%; margin-right: 5%; }
+ul { list-style: none; padding: 0; margin: 0; }
+a {
+  display: block;
+  padding: 14px 10px;
+  background: #eee;
+  color: #172d29;
+  text-decoration: none;
+}
+main:not(:has(section:target)) a[href="#home"],
+main:has(#home:target) a[href="#home"],
+main:has(#news:target) a[href="#news"],
+main:has(#contact:target) a[href="#contact"],
+main:has(#about:target) a[href="#about"] {
+  background: #288348; color: white;
+}
+nav ul li a[href]:hover, a:focus-visible {
+  background: #555 !important; color: white;
+}
+section { display: none; overflow: auto; line-height: 1.5; }
+section:target, main:not(:has(section:target)) #home { display: block; }
+h2 { margin: 0; }
+form { margin: 35px 0 0 35%; }
+button {
+  background: #173b42;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 13px;
+  font: bold 16px Arial;
+  cursor: pointer;
+  animation: jump 1.6s infinite;
+}
+@keyframes jump {
+  0%, 45%, 100% { transform: translateY(0); }
+  22% { transform: translateY(-15px); }
+}
+button:hover, button:focus { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) {
+  button { animation: none; }
+}
+@media (max-width: 580px) {
+  nav { float: none; width: 100%; margin-bottom: 22px; }
+  form { margin-left: 0; }
+}
